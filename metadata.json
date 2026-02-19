@@ -1,0 +1,33 @@
+{
+  "id": "quantum-key-distribution",
+  "name": "BB84 Quantum Key Distribution",
+  "category": "cryptography",
+  "description": "BB84 QKD protocol: Alice encodes 4 classical bits in randomly chosen Z or X bases; Bob measures.",
+  "long_description": "BB84, the first quantum key distribution protocol, uses the non-orthogonality of quantum states to detect eavesdropping. Alice encodes random bits using either the Z basis (|0\u27e9/|1\u27e9) or X basis (|+\u27e9/|\u2212\u27e9). Bob measures in a random basis. Where bases match, the bit is kept; mismatches are discarded. Any eavesdropping introduces detectable errors. This circuit models one round of BB84 with fixed bits=1010 and Alice bases=Z,X,X,Z; Bob measures in Z,Z,X,Z.",
+  "difficulty": "intermediate",
+  "qubit_count": 4,
+  "clbit_count": 4,
+  "gate_count": 7,
+  "depth": 4,
+  "tags": [
+    "qkd",
+    "bb84",
+    "cryptography",
+    "key-distribution",
+    "security"
+  ],
+  "circuit_formats": [
+    "qasm2"
+  ],
+  "source_file": "circuit.qasm",
+  "expected_output": "c[0]=1 (match), c[1]=? (mismatch\u2014random), c[2]=1 (match), c[3]=0 (match)",
+  "references": [
+    {
+      "title": "Bennett & Brassard (1984). Quantum Cryptography: Public Key Distribution and Coin Tossing. ICCSSP '84",
+      "url": "https://doi.org/10.1016/j.tcs.2014.05.025"
+    }
+  ],
+  "author": "OpenQC Community",
+  "license": "MIT",
+  "version": "1.0.0"
+}
