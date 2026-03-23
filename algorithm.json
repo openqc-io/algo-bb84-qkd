@@ -1,0 +1,29 @@
+{
+  "slug": "bb84-qkd",
+  "name": "BB84 Quantum Key Distribution",
+  "version": "1.0.0",
+  "author": "iniestarchen",
+  "license": "Apache-2.0",
+  "description": "BB84 QKD protocol: Alice encodes bits in randomly chosen bases; Bob measures to establish shared secret key.",
+  "industries": [
+    "cryptography"
+  ],
+  "techniques": [
+    "gate"
+  ],
+  "difficulty": "intermediate",
+  "computation_model": "gate",
+  "algorithm_type": "circuit",
+  "qubit_count": 1,
+  "tags": [
+    "qkd",
+    "bb84",
+    "cryptography",
+    "key-distribution"
+  ],
+  "access": "open",
+  "source": "official",
+  "metadata": {
+    "year_introduced": 1984
+  }
+}
