@@ -5,6 +5,10 @@
   "author": "iniestarchen",
   "license": "Apache-2.0",
   "description": "BB84 QKD protocol: Alice encodes bits in randomly chosen bases; Bob measures to establish shared secret key.",
+  "owner": "openqc",
+  "scope": "catalog",
+  "access": "open",
+  "implementation_mode": "catalog_synced",
   "industries": [
     "cryptography"
   ],
@@ -21,9 +25,10 @@
     "cryptography",
     "key-distribution"
   ],
-  "access": "open",
-  "source": "official",
   "metadata": {
     "year_introduced": 1984
-  }
+  },
+  "circuit_qasm_path": "circuit.qasm",
+  "template_path": "template.py",
+  "status": "available"
 }
